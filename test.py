@@ -4,6 +4,8 @@ import cv2
 import numpy as np
 from PIL import Image
 import pytesseract
+pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+
 
 from PyQt5.QtWidgets import (
     QApplication, QMainWindow, QPushButton, QLabel,
